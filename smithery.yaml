@@ -1,0 +1,21 @@
+name: auditspark
+version: 1.0.0
+description: AI-powered website audit — SEO, performance, accessibility, security, content quality, and 10+ other categories. Get a scored report in under 2 minutes.
+homepage: https://auditspark.io
+repository: https://github.com/brianontech-bot/auditspark-mcp
+license: MIT
+
+tools:
+  - poll_until_done
+  - audit_website
+  - get_audit_status
+  - get_full_report
+
+startCommand:
+  type: stdio
+  command: npx
+  args: ["-y", "auditspark-mcp"]
+  env:
+    AUDITSPARK_API_KEY:
+      description: "Your AuditSpark API key. Free tier (3 audits/day): register at https://auditspark.io/api/api-keys-register. Subscriber keys unlock full reports and higher quotas."
+      required: true

@@ -1,0 +1,40 @@
+{
+  "name": "auditspark-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AuditSpark — audit any website from Claude. Scores SEO, performance, accessibility, UX, content, and 10+ other categories in under 2 minutes.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "auditspark-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "website-audit",
+    "seo",
+    "accessibility",
+    "performance",
+    "auditspark",
+    "claude",
+    "ai-agent"
+  ],
+  "author": "Purple Kiwi AI <support@auditspark.io> (https://auditspark.io)",
+  "license": "MIT",
+  "homepage": "https://auditspark.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brianontech-bot/auditspark-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brianontech/auditspark-mcp/issues"
+  }
+}
