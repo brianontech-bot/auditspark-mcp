@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "bin": {
-    "auditspark-mcp": "./index.js"
+    "auditspark-mcp": "index.js"
   },
   "scripts": {
     "start": "node index.js"
@@ -32,9 +32,9 @@
   "homepage": "https://auditspark.io",
   "repository": {
     "type": "git",
-    "url": "https://github.com/brianontech-bot/auditspark-mcp.git"
+    "url": "git+https://github.com/brianontech-bot/auditspark-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/brianontech/auditspark-mcp/issues"
+    "url": "https://github.com/brianontech-bot/auditspark-mcp/issues"
   }
 }
